@@ -1,0 +1,126 @@
+# Monterra Bay Mobile App
+
+A premium residential mobile app for Monterra Bay luxury beach resort on Egypt's North Coast.
+
+## 📂 Project Structure
+
+```
+monterra-vercel/
+├── pages/                 # Next.js pages
+│   ├── _app.js           # App wrapper with global styles
+│   └── index.js          # Home page (renders MonterraApp)
+├── src/
+│   └── components/
+│       └── MonterraApp.jsx  # Main React component
+├── public/
+│   └── images/           # Static images (NOT base64 encoded)
+│       ├── carousel-1.jpg
+│       ├── carousel-2.jpg
+│       ├── carousel-3.jpg
+│       ├── carousel-4.jpg
+│       ├── carousel-5.jpg
+│       └── carousel-6.jpg
+├── styles/
+│   └── globals.css       # Global Tailwind styles
+├── package.json          # Dependencies
+├── next.config.js        # Next.js config
+├── tailwind.config.js    # Tailwind CSS config
+└── vercel.json          # Vercel deployment config
+```
+
+## 🚀 Deploy to Vercel
+
+### Quick Deploy (1 minute)
+
+1. **Push to GitHub:**
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git remote add origin https://github.com/YOUR_USERNAME/monterra-bay-app.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+2. **Deploy to Vercel:**
+   - Go to **vercel.com**
+   - Click "New Project"
+   - Import your GitHub repository
+   - Click "Deploy"
+   - **Done!** Your app is live 🎉
+
+### Or Deploy from ZIP
+
+1. Download this folder
+2. Go to **vercel.com**
+3. Click "Deploy" 
+4. Drop this folder
+5. **Instant deploy!**
+
+## 🏠 Features
+
+✅ Auto-playing image carousel  
+✅ Real photos in `/public/images` folder (NOT base64)  
+✅ Maintenance bills tracker  
+✅ Gate access with QR code  
+✅ Guest pass management  
+✅ Mobile responsive design  
+✅ Tailwind CSS styling  
+✅ Lucide React icons  
+
+## 📸 Images
+
+All images are stored in `/public/images/` as regular JPG files:
+
+- `carousel-1.jpg` — Your Everyday Sahel Lifestyle
+- `carousel-2.jpg` — Night Pool Elegance
+- `carousel-3.jpg` — Daytime Architecture
+- `carousel-4.jpg` — Sunset Golden Hour
+- `carousel-5.jpg` — Beach Paradise
+- `carousel-6.jpg` — Beach Club Serenity
+
+Images are referenced as URLs: `/images/carousel-1.jpg`
+
+## 🔧 Development
+
+### Install dependencies:
+```bash
+npm install
+```
+
+### Run locally:
+```bash
+npm run dev
+```
+
+Then open **http://localhost:3000**
+
+### Build for production:
+```bash
+npm run build
+npm start
+```
+
+## 📱 Screens
+
+- **Home** — Welcome, property value, maintenance bills, quick actions
+- **Gate Access** — QR code (shows when bills = 0), guest passes
+- **Services** — Coming soon
+- **Payments** — Coming soon
+- **Community** — Coming soon
+
+## 🎨 Brand
+
+- **Colors:** Teal (#0d9488), Orange (#f97316), Emerald, Amber
+- **Font:** System fonts + Tailwind
+- **Layout:** Mobile-first (max-width: 480px)
+
+## ✅ Ready to Deploy
+
+This project is 100% ready for Vercel deployment. All dependencies are listed, images are in the public folder, and configuration is complete.
+
+Just push to GitHub or upload to Vercel and you're done! 🚀
+
+---
+
+**Made with ❤️ for Monterra Bay**

@@ -1,0 +1,5 @@
+import MonterraApp from '@/components/MonterraApp';
+
+export default function Home() {
+  return <MonterraApp />;
+}
